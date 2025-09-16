@@ -1,0 +1,25 @@
+target/
+*.iml
+*.ipr
+*.iws
+.idea/
+.gradle/
+.mvn/wrapper/maven-wrapper.jar
+
+# Node / Vite
+node_modules/
+dist/
+.cache/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+# If using npm: keep package-lock.json, otherwise ignore it:
+# package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
