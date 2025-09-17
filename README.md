@@ -13,7 +13,7 @@ A full-stack blueprint for a school‑bus tracking app with:
 
 ## 1) High‑Level Architecture
 
-```mermaid
+```
 flowchart LR
   subgraph Sim[Python Bus Simulator]
     P1[Async Workers\nper bus]
